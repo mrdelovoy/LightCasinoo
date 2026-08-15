@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "Light Casino",
+    "slug": "light-casino",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.lightcasino.app"
+    }
+  }
+}
